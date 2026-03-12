@@ -1,0 +1,3 @@
+Place your profile photo in this folder.
+Rename it to: photo.jpg
+It will automatically appear in the hero section of your portfolio.
