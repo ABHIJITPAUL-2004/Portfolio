@@ -39,12 +39,17 @@ export const PROFILE = {
   ],
 };
 
+/**
+ * Helper to resolve public/ assets cleanly on both localhost and GitHub Pages (/Portfolio/)
+ */
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const HERO_MEDIA = {
-  suitCutout: '/assets/optimized/hero-paul-suit-cutout.webp',
-  cvCutout: '/assets/optimized/hero-paul-cv-cutout.webp',
-  suitFallback: '/assets/hero-paul-suit.png',
-  cvFallback: '/assets/hero-paul-cv-overlay.png',
-  finale: '/assets/optimized/finale-vision.webp',
+  suitCutout: asset('assets/optimized/hero-paul-suit-cutout.webp'),
+  cvCutout: asset('assets/optimized/hero-paul-cv-cutout.webp'),
+  suitFallback: asset('assets/hero-paul-suit.png'),
+  cvFallback: asset('assets/hero-paul-cv-overlay.png'),
+  finale: asset('assets/optimized/finale-vision.webp'),
 };
 
 export const EXPERIENCE = [
@@ -97,8 +102,8 @@ export const PROJECTS = [
     subtitle: 'AI Spend Audit SaaS MVP',
     year: '2026',
     category: 'Full Stack · SaaS',
-    image: '/assets/optimized/project-fintrack.webp',
-    fallbackImage: '/assets/project-fintrack.png',
+    image: asset('assets/optimized/project-fintrack.webp'),
+    fallbackImage: asset('assets/project-fintrack.png'),
     accent: '#1d4ed8',
     summary:
       'An AI spend audit SaaS platform built for startups to track, analyze, and uncover hidden overspending across ChatGPT, Claude, Cursor, GitHub Copilot, Gemini, OpenAI API, and Anthropic API.',
@@ -132,8 +137,8 @@ export const PROJECTS = [
     subtitle: 'Distributed Cinema Booking Backend',
     year: '2026',
     category: 'Backend · Microservices',
-    image: '/assets/optimized/project-cinepass.webp',
-    fallbackImage: '/assets/project-cinepass.png',
+    image: asset('assets/optimized/project-cinepass.webp'),
+    fallbackImage: asset('assets/project-cinepass.png'),
     accent: '#1d4ed8',
     summary:
       'Microservices-based cinema ticket booking backend engineered with Java Spring Boot and Service-Oriented Architecture (SOA) — featuring domain services, API Gateway, and Netflix Eureka discovery.',
@@ -161,8 +166,8 @@ export const PROJECTS = [
     subtitle: 'Smart Home Value Booster',
     year: '2026',
     category: 'Full Stack · Java + Web',
-    image: '/assets/optimized/finale-vision.webp',
-    fallbackImage: '/assets/finale-vision.png',
+    image: asset('assets/optimized/finale-vision.webp'),
+    fallbackImage: asset('assets/finale-vision.png'),
     accent: '#1d4ed8',
     summary:
       '“Don’t just sell a house. Sell potential.” A data-backed web platform helping Indian homeowners identify high-ROI home improvements before listing, backed by a dedicated Java service layer.',
@@ -196,8 +201,8 @@ export const PROJECTS = [
     subtitle: 'Farmers Marketplace Platform',
     year: '2025',
     category: 'Frontend · React',
-    image: '/assets/optimized/project-agricraft.webp',
-    fallbackImage: '/assets/project-agricraft.png',
+    image: asset('assets/optimized/project-agricraft.webp'),
+    fallbackImage: asset('assets/project-agricraft.png'),
     accent: '#1d4ed8',
     summary:
       'A global marketplace web application built for farmers to showcase and trade value-added agricultural goods directly with buyers using a clean React 18, Vite 7, and Material UI architecture.',
@@ -225,8 +230,8 @@ export const PROJECTS = [
     subtitle: 'Value-Added Farm Goods E-Commerce',
     year: '2025',
     category: 'Full Stack · AgriTech',
-    image: '/assets/optimized/project-agricraft.webp',
-    fallbackImage: '/assets/project-agricraft.png',
+    image: asset('assets/optimized/project-agricraft.webp'),
+    fallbackImage: asset('assets/project-agricraft.png'),
     accent: '#1d4ed8',
     summary:
       'An evolved agriculture-focused e-commerce platform connecting farmers directly with global buyers, featuring role-based workflows across Farmer, Buyer, and Admin accounts with responsive UI.',
@@ -254,8 +259,8 @@ export const PROJECTS = [
     subtitle: 'Personalized Patient Care Portal',
     year: '2025',
     category: 'Full Stack · HealthTech',
-    image: '/assets/optimized/project-railway-rust.webp',
-    fallbackImage: '/assets/project-railway-rust.png',
+    image: asset('assets/optimized/project-railway-rust.webp'),
+    fallbackImage: asset('assets/project-railway-rust.png'),
     accent: '#1d4ed8',
     summary:
       'A streamlined healthcare scheduling web application focused on personalized patient care and service discovery, built with React and Vite for fast appointment browsing and booking flows.',
@@ -284,8 +289,8 @@ export const CERTIFICATIONS = [
     title: 'AWS Certified Cloud Practitioner',
     issuer: 'Amazon Web Services',
     date: 'Jul 2026',
-    image: '/assets/optimized/cert-aws.webp',
-    fallbackImage: '/assets/cert-aws.png',
+    image: asset('assets/optimized/cert-aws.webp'),
+    fallbackImage: asset('assets/cert-aws.png'),
     // Paste your Credly/AWS badge URL from your resume PDF here
     verifyUrl: '',
     badgeLabel: 'Cloud Foundation',
@@ -295,8 +300,8 @@ export const CERTIFICATIONS = [
     title: 'Fundamentals of Deep Learning',
     issuer: 'NVIDIA Deep Learning Institute',
     date: 'Feb 2026',
-    image: '/assets/optimized/cert-nvidia.webp',
-    fallbackImage: '/assets/cert-nvidia.png',
+    image: asset('assets/optimized/cert-nvidia.webp'),
+    fallbackImage: asset('assets/cert-nvidia.png'),
     verifyUrl: 'https://learn.nvidia.com/certificates?id=85IJM8mjSJKlhS0D_92eYA',
     badgeLabel: 'Deep Learning',
   },
@@ -305,8 +310,8 @@ export const CERTIFICATIONS = [
     title: 'IBM Machine Learning Specialization',
     issuer: 'IBM via Coursera',
     date: 'Oct 2025',
-    image: '/assets/optimized/cert-ibm-ml.webp',
-    fallbackImage: '/assets/cert-ibm-ml.png',
+    image: asset('assets/optimized/cert-ibm-ml.webp'),
+    fallbackImage: asset('assets/cert-ibm-ml.png'),
     verifyUrl: 'https://www.coursera.org/account/accomplishments/specialization/0L6G59SFRP3B',
     badgeLabel: 'Machine Learning',
   },
@@ -315,8 +320,8 @@ export const CERTIFICATIONS = [
     title: 'PostgreSQL for Everybody Specialization',
     issuer: 'University of Michigan · Coursera',
     date: 'Nov 2025',
-    image: '/assets/optimized/cert-postgresql.webp',
-    fallbackImage: '/assets/cert-postgresql.png',
+    image: asset('assets/optimized/cert-postgresql.webp'),
+    fallbackImage: asset('assets/cert-postgresql.png'),
     verifyUrl: 'https://www.coursera.org/account/accomplishments/specialization/3CH28P1J9SU6',
     badgeLabel: 'Databases',
   },
@@ -325,8 +330,8 @@ export const CERTIFICATIONS = [
     title: 'Introduction to Operating Systems',
     issuer: 'Coursera Specialization',
     date: 'Oct 2025',
-    image: '/assets/optimized/cert-os.webp',
-    fallbackImage: '/assets/cert-os.png',
+    image: asset('assets/optimized/cert-os.webp'),
+    fallbackImage: asset('assets/cert-os.png'),
     verifyUrl: 'https://www.coursera.org/account/accomplishments/specialization/0G90LY7ESEHY',
     badgeLabel: 'Systems',
   },
